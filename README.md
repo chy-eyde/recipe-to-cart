@@ -112,8 +112,3 @@ The script uses `claude-sonnet-4-5-20241022` by default. You can switch to `clau
 ## Cost
 
 Each run costs a few cents in Claude API usage depending on the number of photos and the model used. Haiku is cheapest, Sonnet is moderately priced. At weekly usage for meal planning, expect to spend less than $1/month.
-
-## License
-
-MIT (??)
-
